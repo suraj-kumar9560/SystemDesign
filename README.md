@@ -16,7 +16,7 @@ reasoning behind every architectural decision.
 
 | Day | Project | Documentation | Source Code | Status |
 |-----|---------|---------------|-------------|--------|
-| 01 | Parking Lot Management System | [Overview](https://github.com/suraj-kumar9560/SystemDesign/blob/main/src/main/java/systemDesign/Projects/ParkingLotManagementSystem/ParkingLotManagementSystem.md) | ✅ Completed |
+| 01 | Parking Lot Management System | [Overview](https://github.com/suraj-kumar9560/SystemDesign/blob/main/src/main/java/systemDesign/Projects/ParkingLotManagementSystem/ParkingLotManagementSystem.md) | [code](https://github.com/suraj-kumar9560/SystemDesign/tree/main/src/main/java/systemDesign/Projects/ParkingLotManagementSystem) |✅ Completed |
 
 ## 🛠️ Technologies and Concepts
 
